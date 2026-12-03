@@ -1,0 +1,8 @@
+## Interface: 16001
+## Title: CombatLogActivity
+## Notes: Minimap icon showing whether combat logging is on. Warns in chat when it changes and says what changed it.
+## Version: 1.0.0
+## SavedVariables: CombatLogActivityDB
+## IconTexture: Interface\Icons\INV_Misc_Note_01
+
+Core.lua
